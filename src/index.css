@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cinzel", "Trajan", ui-serif, Georgia, serif;
+  
+  --color-obsidian: #010a13;
+  --color-cosmic-navy: #091428;
+  --color-antique-gold: #c8aa6e;
+  --color-hextech-blue: #0ac8b9;
+  --color-cream-white: #f0e6d2;
+  --color-muted-gold: #cdbeac;
+
+  --animate-fade-in: fadeIn 0.8s ease-out forwards;
+  --animate-glow: glow 2s infinite alternate;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #0ac8b9, 0 0 10px #0ac8b9; }
+  to { text-shadow: 0 0 10px #0ac8b9, 0 0 20px #0ac8b9, 0 0 30px #0ac8b9; }
+}
+
+@utility text-shadow-glow {
+  text-shadow: 0 0 10px rgba(10, 200, 185, 0.6), 0 0 20px rgba(10, 200, 185, 0.4);
+}
+
+body {
+  background-color: var(--color-obsidian);
+  color: var(--color-cream-white);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-hextech-blue);
+  color: var(--color-obsidian);
+}
+
+/* Custom Scrollbar for the Hextech Vibe */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-obsidian);
+  border-left: 1px solid rgba(200, 170, 110, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-antique-gold);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hextech-blue);
+}

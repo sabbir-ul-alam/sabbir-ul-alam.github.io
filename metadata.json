@@ -1,0 +1,6 @@
+{
+  "name": "Sabbir Hextech Portfolio",
+  "description": "A high-fidelity Hextech-themed portfolio for Sabbir-Ul-Alam Sabbir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
